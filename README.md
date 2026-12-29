@@ -36,6 +36,11 @@ We work together to transform ideas into modern software applications that help 
 <a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/java/java.svg"/></a>
 <a href="https://react.dev/" target="_blank"><img align="left" alt="React" height="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg"/></a>
 
+<a href="https://nodejs.org/" target="_blank">
+  <img align="left" alt="Node.js" height="42px"
+  src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg"/>
+</a>
+
 <br clear="left"/>
 
 ### 🎯 Our Mission
